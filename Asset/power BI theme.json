@@ -1,0 +1,69 @@
+{
+  "name": "Aesthetic Light",
+  "dataColors": [
+    "#4A90E2",
+    "#50E3C2",
+    "#FF6B6B",
+    "#F5A623",
+    "#9B51E0",
+    "#43C6AC",
+    "#F8BACF",
+    "#36454F"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#333333",
+  "tableAccent": "#4A90E2",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#EAEAEA" } },
+            "radius": 8
+          }
+        ],
+        "visualHeader": [
+          {
+            "foreground": { "solid": { "color": "#777777" } },
+            "titleFontFamily": "Segoe UI"
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#000000" } },
+            "position": "Outer",
+            "preset": "Bottom",
+            "shadowBlur": 10,
+            "shadowSpread": -5,
+            "transparency": 90
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#F8F9FA" } },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": { "solid": { "color": "#F8F9FA" } },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}
